@@ -42,8 +42,6 @@ I enjoy turning messy spreadsheets into **clean, visual dashboards** that anyone
 
 ## 🤝 Connect With Me 
 
-## 🤝 Connect With Me  
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/simmi-jha-a535a7204/) 
 [![Email](https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:simmijha1707@gmail.com)  
 
