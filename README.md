@@ -29,11 +29,10 @@ I enjoy transforming raw data into actionable insights through **SQL, Excel dash
 ## 🚀 Featured Projects  
 
 - 📊 [Pizza Sales Analysis](https://github.com/simmijhaa/Pizza-Sales-Analysis)  
-  Dashboard & insights using Excel (Pivot tables & charts).  
+  Analyzed ~50K records for revenue trends & top products using **SQL, Power BI & Excel**.    
 
 - 📈 [HR Analytics Dashboard](https://github.com/simmijhaa/HR-Analytics-Dashboard)  
-  Interactive Excel dashboard showing HR KPIs & attrition trends.  
-
+  Workforce attrition dashboard built with **Power BI & Excel**. 
 
 ## 💡 Fun Fact  
 I enjoy turning messy spreadsheets into **clean, visual dashboards** that anyone can understand.  
